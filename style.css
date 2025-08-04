@@ -1,0 +1,41 @@
+/*
+Theme Name: My Custom Theme
+Author: Your Name
+Description: A custom WordPress theme created from scratch.
+Version: 1.0
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background: #0073aa;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+footer {
+    background: #eee;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9rem;
+    color: #777;
+}
